@@ -1,0 +1,9 @@
+CREATE DATABASE CourseDB;
+USE CourseDB;
+CREATE TABLE courses (
+    course_id INT AUTO_INCREMENT PRIMARY KEY,
+    course_name VARCHAR(100),
+    description TEXT,
+    duration VARCHAR(50),
+    fee DOUBLE
+);
